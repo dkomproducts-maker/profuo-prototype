@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>Profuo · New or edit user</title>
+<link href="https://fonts.googleapis.com/css2?family=Gabarito:wght@400;500;600;700&family=Nunito:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/app.css">
+</head>
+<body>
+<a class="backlink" href="index.html">← All screens</a>
+<div class="phone">
+  <div class="status"><span>9:41</span><span class="sig">●●● ▮</span></div>
+  <div class="scroll">
+<div class="bar"><a class="icon-btn" href="Users.html" aria-label="Back"><svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></a><h2>New user</h2></div><div class="section"><div class="card form">
+  <label class="field"><span>Full name</span><input type="text" placeholder="Name and surname"></label>
+  <label class="field"><span>Phone number</span><input type="tel" inputmode="tel" placeholder="+992"></label>
+  <label class="field"><span>Role</span><select><option>Manager</option><option>Owner</option></select></label>
+  <label class="field"><span>Password</span><input type="text" value="Set a first password"></label>
+</div><div class="note">Give the phone number and password to the person. They can change the password after signing in.
+Opened for an existing user, this screen also has Reset password and Remove access.</div></div>
+<div style="flex:1"></div><button class="btn" type="button" data-toast="User saved" data-go="Users.html">Save user</button>
+  </div>
+  
+  
+  
+  <div class="toast" id="toast"></div>
+</div>
+<script src="assets/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>Profuo · Pay worker or give advance</title>
+<link href="https://fonts.googleapis.com/css2?family=Gabarito:wght@400;500;600;700&family=Nunito:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/app.css">
+</head>
+<body>
+<a class="backlink" href="index.html">← All screens</a>
+<div class="phone">
+  <div class="status"><span>9:41</span><span class="sig">●●● ▮</span></div>
+  <div class="scroll">
+<div class="bar"><a class="icon-btn" href="javascript:history.back()" aria-label="Back"><svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></a><h2>Pay worker</h2></div>
+<div class="seg" data-seg="paykind"><button type="button" class="on" data-val="payout">Pay wages</button><button type="button" data-val="advance">Give advance</button></div>
+<div class="amount"><div class="v"><input class="num" type="text" inputmode="decimal" value="1 800" aria-label="Amount"><small>TJS</small></div>
+<p>Daler Mirzoev · still to pay 1 800</p></div>
+<div class="section"><div class="card form">
+  <label class="field"><span>Worker</span><select><option>Bahrom Nazarov</option><option selected>Daler Mirzoev</option><option>Rustam Hakimov</option><option>Anvar Sharipov</option><option>Ismoil Kurbonov</option><option>Firuz Azizov</option><option>Komron Yusupov</option><option>Parviz Odinaev</option><option>Umed Sattorov</option></select></label>
+  <label class="field"><span>Date</span><input type="date" value="2026-12-14"></label>
+  <label class="field"><span>Note</span><input type="text" placeholder="Optional"></label>
+</div>
+<div class="note" data-when="payout">A payout lowers what is still to pay. It does not add a new expense.</div>
+<div class="note" data-when="advance" hidden>An advance is money given before the work is recorded. It is taken off later wages.</div></div>
+<div style="flex:1"></div>
+<button class="btn" type="button" data-toast="Payment saved" data-go="back">Save payment</button>
+  </div>
+  
+  
+  
+  <div class="toast" id="toast"></div>
+</div>
+<script src="assets/app.js"></script>
+</body>
+</html>

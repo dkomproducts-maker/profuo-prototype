@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>Profuo · New or edit worker</title>
+<link href="https://fonts.googleapis.com/css2?family=Gabarito:wght@400;500;600;700&family=Nunito:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/app.css">
+</head>
+<body>
+<a class="backlink" href="index.html">← All screens</a>
+<div class="phone">
+  <div class="status"><span>9:41</span><span class="sig">●●● ▮</span></div>
+  <div class="scroll">
+<div class="bar"><a class="icon-btn" href="People.html" aria-label="Back"><svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></a><h2>New worker</h2></div><div class="section"><div class="card form">
+  <label class="field"><span>Full name</span><input type="text" placeholder="Name and surname"></label>
+  <label class="field"><span>Phone</span><input type="tel" inputmode="tel" placeholder="Optional"></label>
+  <label class="field"><span>Manager</span><select><option>Farrukh Rahimov</option><option>Jamshed Saidov</option><option>Sitora Karimova</option></select></label>
+  <label class="field"><span>Pay type</span><select><option>Per day</option><option>Per piece</option><option>Fixed monthly</option></select></label>
+  <label class="field"><span>Rate, TJS</span><input type="text" inputmode="decimal" class="num" placeholder="For example 300"></label>
+</div><div class="note">Workers do not sign in. Their manager records their work and pay.</div></div>
+<div style="flex:1"></div>
+<button class="btn" type="button" data-toast="Worker saved" data-go="People.html">Save worker</button>
+  </div>
+  
+  
+  
+  <div class="toast" id="toast"></div>
+</div>
+<script src="assets/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>Profuo · New or edit project</title>
+<link href="https://fonts.googleapis.com/css2?family=Gabarito:wght@400;500;600;700&family=Nunito:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/app.css">
+</head>
+<body>
+<a class="backlink" href="index.html">← All screens</a>
+<div class="phone">
+  <div class="status"><span>9:41</span><span class="sig">●●● ▮</span></div>
+  <div class="scroll">
+<div class="bar"><a class="icon-btn" href="Projects.html" aria-label="Back"><svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></a><h2>New project</h2></div><div class="section"><div class="card form">
+  <label class="field"><span>Name</span><input type="text" placeholder="For example: Kitchen set, Rudaki 45"></label>
+  <label class="field"><span>Manager</span><select><option>Farrukh Rahimov</option><option>Jamshed Saidov</option><option>Sitora Karimova</option></select></label>
+  <label class="field"><span>Client</span><input type="text" placeholder="Optional"></label>
+  <label class="field"><span>Agreed price, TJS</span><input type="text" inputmode="decimal" class="num" placeholder="0"></label>
+  <label class="field"><span>Start date</span><input type="date" value="2026-12-14"></label>
+  <label class="field"><span>Status</span><select><option>Active</option><option>Closed</option></select></label>
+</div>
+<div class="note">Opened from an existing project, this screen shows its values and a Close project button.</div></div>
+<div style="flex:1"></div>
+<button class="btn" type="button" data-toast="Project saved" data-go="Projects.html">Save project</button>
+  </div>
+  
+  
+  
+  <div class="toast" id="toast"></div>
+</div>
+<script src="assets/app.js"></script>
+</body>
+</html>

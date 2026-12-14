@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>Profuo · Новый работник или изменение</title>
+<link href="https://fonts.googleapis.com/css2?family=Gabarito:wght@400;500;600;700&family=Nunito:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/app.css">
+</head>
+<body>
+<a class="backlink" href="index.html">← Все экраны</a>
+<div class="phone">
+  <div class="status"><span>9:41</span><span class="sig">●●● ▮</span></div>
+  <div class="scroll">
+<div class="bar"><a class="icon-btn" href="People.html" aria-label="Назад"><svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></a><h2>Новый работник</h2></div><div class="section"><div class="card form">
+  <label class="field"><span>Имя и фамилия</span><input type="text" placeholder="Имя и фамилия"></label>
+  <label class="field"><span>Телефон</span><input type="tel" inputmode="tel" placeholder="Необязательно"></label>
+  <label class="field"><span>Менеджер</span><select><option>Фаррух Рахимов</option><option>Джамшед Саидов</option><option>Ситора Каримова</option></select></label>
+  <label class="field"><span>Тип оплаты</span><select><option>За день</option><option>Сдельно</option><option>Оклад</option></select></label>
+  <label class="field"><span>Ставка, смн</span><input type="text" inputmode="decimal" class="num" placeholder="Например 300"></label>
+</div><div class="note">Работники не входят в приложение. Их работу и оплату записывает менеджер.</div></div>
+<div style="flex:1"></div>
+<button class="btn" type="button" data-toast="Работник сохранён" data-go="People.html">Сохранить работника</button>
+  </div>
+  
+  
+  
+  <div class="toast" id="toast"></div>
+</div>
+<script src="../assets/app.js"></script>
+</body>
+</html>

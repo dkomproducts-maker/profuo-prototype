@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>Profuo · Добавить запись</title>
+<link href="https://fonts.googleapis.com/css2?family=Gabarito:wght@400;500;600;700&family=Nunito:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/app.css">
+</head>
+<body>
+<a class="backlink" href="index.html">← Все экраны</a>
+<div class="phone">
+  <div class="status"><span>9:41</span><span class="sig">●●● ▮</span></div>
+  <div class="scroll">
+<div class="bar"><a class="icon-btn" href="javascript:history.back()" aria-label="Закрыть"><svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></a><h2 class="mid">Новая запись</h2><span class="spacer"></span></div>
+<div class="seg" data-seg="kind"><button type="button" class="on" data-val="expense">Расход</button><button type="button" data-val="income">Доход</button></div>
+<div class="amount"><div class="v"><input class="num" id="amount" type="text" inputmode="decimal" value="2 340" aria-label="Сумма"><small>смн</small></div></div>
+<div data-when="expense"><div class="chips" data-single><button type="button" class="chip on">Материалы</button><button type="button" class="chip">Зарплата</button><button type="button" class="chip">Транспорт</button><button type="button" class="chip">Инструменты</button><button type="button" class="chip">Аренда</button><button type="button" class="chip">Прочее</button></div></div>
+<div data-when="income" hidden><div class="chips" data-single><button type="button" class="chip on">Оплата клиента</button><button type="button" class="chip">Прочий доход</button></div></div>
+<div class="section"><div class="card form">
+  <label class="field"><span>Проект</span><select id="project"><option>Кухня, Рудаки 45</option><option>Шкафы, отель «Сарез»</option><option>Спальня, ул. Сомони</option><option>Стойка ресепшн, клиника</option><option>Школьные шкафы ×40</option><option>Столы для кафе ×16</option><option>Стеллажи для магазина</option><option>Офисные двери ×24</option><option>Без проекта (общее)</option></select></label>
+  <label class="field"><span>Менеджер</span><select><option>Фаррух Рахимов</option><option>Джамшед Саидов</option><option>Ситора Каримова</option><option>Компания, без менеджера</option></select></label>
+  <div data-when="expense"><label class="field"><span>Работник</span><select><option>Не указан</option><option>Бахром Назаров</option><option>Далер Мирзоев</option><option>Рустам Хакимов</option><option>Анвар Шарипов</option><option>Исмоил Курбонов</option><option>Фируз Азизов</option><option>Комрон Юсупов</option><option>Парвиз Одинаев</option><option>Умед Сатторов</option></select></label></div>
+  <label class="field"><span>Дата</span><input type="date" value="2026-12-14"></label>
+  <label class="field"><span>Заметка</span><input type="text" value="Фурнитура и ручки"></label>
+  <button class="field" type="button"><span>Фото чека</span><b class="muted"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><circle cx="12" cy="13.5" r="3.5"/><path d="M8 7l1.5-3h5L16 7"/></svg> Добавить</b></button>
+</div>
+<div class="note" data-when="expense">Если выбрать работника и категорию «Зарплата», сумма добавится к заработку работника.</div>
+<div class="note" data-when="income" hidden>«Прочий доход» — для мелких продаж, например остатков материала.</div>
+</div>
+<div style="flex:1"></div>
+<button class="btn" type="button" id="save" data-toast="Сохранено" data-go="back" data-label-expense="Сохранить расход" data-label-income="Сохранить доход">Сохранить расход</button>
+  </div>
+  
+  
+  
+  <div class="toast" id="toast"></div>
+</div>
+<script src="../assets/app.js"></script>
+</body>
+</html>
